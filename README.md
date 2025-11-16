@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Hospital
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
@@ -58,7 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-=======
+
 # Hospital-management-system-frontend
 A complete and responsive frontend application for a Hospital Management System, built using Angular and designed to deliver a smooth and efficient experience for hospital administrators, doctors, nurses, and patients.
->>>>>>> 58d3dcb959238a507fba16e49c6f328bb0c2de8d
+
