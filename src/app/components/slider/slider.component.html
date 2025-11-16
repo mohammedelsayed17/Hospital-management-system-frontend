@@ -1,0 +1,14 @@
+<div class="slider container">
+    <div *ngFor="let slid of slides; let i=index" class="slid" [class.active]="i===currentSlide">
+        <img [src]="slid.image" alt="slid image"  class="slide-image">
+         <div class="slide-content">
+            <h2>{{ slid.title }}</h2>
+            <p>{{ slid.text }}</p>
+            <button>{{ slid.buttonText }}</button>
+        </div>          
+
+    </div>
+     <button class="nav prev" (click)="prevslid()">&#10094;</button>
+  <button class="nav next" (click)="nextSlid()">&#10095;</button>
+
+</div>

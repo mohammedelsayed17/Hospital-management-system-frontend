@@ -1,0 +1,16 @@
+<!-- <p>departments works!</p> -->
+<section class="departments-section">
+     <h2>Our Departments</h2>
+      <div class="departments-slider">
+         <button class="slide-btn prev" (click)="prev()">&#10094;</button>
+         <div class="departments-container">
+
+              <div class="department-card" *ngFor="let dept of visibleDepartments">
+                    <img [src]="dept.image" alt="{{ dept.name }}" />
+                     <h3>{{ dept.name }}</h3>
+                </div>
+         </div>
+           <button class="slide-btn next" (click)="next()">&#10095;</button>
+      </div>
+
+</section>

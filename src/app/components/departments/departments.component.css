@@ -1,0 +1,139 @@
+.departments-section {
+  text-align: center;
+  padding: 60px 0;
+  background-color: #f8f9fa;
+}
+
+.departments-section h2 {
+  font-size: 2.5rem;
+  color: #0078d7;
+  margin-bottom: 30px;
+}
+.departments-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.departments-container {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  width: 100%;
+  justify-content: center;
+}
+.department-card {
+  flex: 0 0 400px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+  /* height: 200px; */
+}
+.department-card img {
+  width: 100%;
+  height: 350px;
+  border-radius: 15px 15px 0 0;
+  object-fit: cover;
+}
+.department-card h3 {
+  margin: 15px 0;
+  color: #333;
+}
+.department-card:hover {
+  transform: translateY(-5px);
+}
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.slide-btn:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.prev {
+  left: 30px;
+}
+    
+.next {
+  right: 30px;
+}
+
+/* ======================= Responsive Design ======================= */
+
+/* للأجهزة المتوسطة (تابلت) */
+@media (max-width: 992px) {
+  .departments-container {
+    gap: 15px;
+  }
+
+  .department-card {
+    flex: 0 0 300px; /* أصغر شوية من 400px */
+  }
+
+  .department-card img {
+    height: 250px;
+  }
+
+  .departments-section h2 {
+    font-size: 2rem;
+  }
+
+  .slide-btn {
+    font-size: 1.5rem;
+    padding: 8px 12px;
+  }
+}
+
+/* للأجهزة الصغيرة (موبايل كبير) */
+@media (max-width: 768px) {
+  .departments-container {
+    justify-content: flex-start;
+    overflow-x: scroll; /* علشان المستخدم يقدر يسحب الكروت بإيده */
+    scroll-snap-type: x mandatory;
+    padding: 0 10px;
+  }
+
+  .department-card {
+    flex: 0 0 250px;
+    scroll-snap-align: center;
+  }
+
+  .department-card img {
+    height: 200px;
+  }
+
+  .slide-btn {
+    display: none; /* نخفي الأسهم في الموبايل */
+  }
+}
+
+/* للأجهزة الصغيرة جدًا (موبايل صغير) */
+@media (max-width: 500px) {
+  .department-card {
+    flex: 0 0 100%; /* كارت واحد في السطر */
+  }
+
+  .department-card img {
+    height: 180px;
+  }
+
+  .departments-section {
+    padding: 40px 0;
+  }
+
+  .departments-section h2 {
+    font-size: 1.6rem;
+  }
+}
